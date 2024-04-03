@@ -20,11 +20,11 @@ Garantizar el cumplimiento de las reglas establecidas y revertir cambios si es n
 ## Responsabilidades del Desarrollador:
 Ejecución de Tareas Asignadas:
 
-Realizar las tareas asignadas por el arquitecto dentro de la rama correspondiente.
+Realizar las tareas asignadas por el arquitecto creando una rama espeficica para dicha tarea.
 Control de Calidad del Código:
 
-Antes de hacer el push, ejecutar "/vendor/bin/pint/" para asegurar la calidad del código y su compatibilidad con Laravel.
+Antes de hacer el push, el desarrolador debe ejecutar el comando "/vendor/bin/pint/" para asegurar la calidad del código y su compatibilidad con Laravel.
 Creación de Pull Requests:
-
+Al terminar la tarea asignada, el desarrollador debe hacer un push de la rama con los cambios.
 Crear un draft pull request con el formato "[número de tarea] Feature/(nombre clave)".
 Esperar la revisión y aprobación final por parte del arquitecto antes de fusionar los cambios.
