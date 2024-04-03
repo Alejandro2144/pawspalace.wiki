@@ -27,4 +27,4 @@ Antes de hacer el push, el desarrolador debe ejecutar el comando "/vendor/bin/pi
 ### Creación de Pull Requests:
 * Al terminar la tarea asignada, el desarrollador debe hacer un push de la rama con los cambios.
 * Crear un draft pull request con el formato "[número de tarea] Feature/(nombre clave)".
-* Esperar la revisión y aprobación final por parte del arquitecto antes de fusionar los cambios.
+* Esperar la revisión y aprobación final por parte del arquitecto para la fusion de los cambios.
