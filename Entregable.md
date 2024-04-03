@@ -3,7 +3,7 @@
 PAWS PALACE
 Donde la Magia Sucede para las Mascotas
  
-![image](https://github.com/Alejandro2144/pawspalace/assets/74745343/b2ce04dd-57ef-4486-864b-b8249a7a881b)
+![Logo](https://github.com/Alejandro2144/pawspalace/assets/74745343/b2ce04dd-57ef-4486-864b-b8249a7a881b)
 
 # 2.	Modelo verbal definitivo
 
@@ -11,5 +11,8 @@ PawsPalace es una página web dedicada a la venta de productos para mascotas, co
 
 # 3.	Diagrama de clases
 
-![Proyecto Tienda Software (1)](https://github.com/Alejandro2144/pawspalace/assets/74745343/67f54c9b-46c4-431f-887a-c73c65dfe227)
+![Diagrama de clases Tienda Software ](https://github.com/Alejandro2144/pawspalace/assets/74745343/13176cf8-d254-436c-802b-bd9a84fc1c2d)
+
+# 4.	Diagrama de arquitectura
+![Diagrama de Arquitectura MVC](https://github.com/Alejandro2144/pawspalace/assets/74745343/51a8728c-de56-4d16-9ea9-b93ccf6d4aa7)
 
