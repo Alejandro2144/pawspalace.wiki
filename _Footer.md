@@ -5,6 +5,6 @@ Esta guía de estilo de programación establece las normas y prácticas para el 
 
 * Después de haber realizado cambios en el código y antes de hacer un commit al repositorio de github, se debe ejecutar Laravel Pint para asegurar que el código cumpla con las reglas de estilo.
 
-* Para esto debe ir a la terminal, navegar hasta el directorio raíz del proyecto y ejecutar el siguiente comando: ./vendor/bin/pint
+* Para ello debe ir a la terminal, navegar hasta el directorio raíz del proyecto y ejecutar el siguiente comando: ./vendor/bin/pint
 
 * Con esto Laravel Pint analizará automáticamente los archivos del proyecto en busca de posibles violaciones de las reglas de estilo y en caso tal de encontar alguna realizará el cambio correspondiente.
