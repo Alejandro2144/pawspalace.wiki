@@ -3,7 +3,7 @@ Esta guía de estilo de programación establece las normas y prácticas para el 
 
 ### Control de Calidad del Código:
 
-* Después de haber realizado cambios en el código y antes de hacer un commit al repositorio de github, se debe ejecutar Laravel Pint para asegurar que el código cumpla con las reglas de estilo definidas.
+* Después de haber realizado cambios en el código y antes de hacer un commit al repositorio de github, se debe ejecutar Laravel Pint para asegurar que el código cumpla con las reglas de estilo.
 
 * En la terminal, debe navegar hasta el directorio raíz del proyecto y ejecutar el siguiente comando: ./vendor/bin/pint
 
