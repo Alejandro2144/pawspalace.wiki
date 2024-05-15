@@ -1,23 +1,28 @@
-# -Reglas de Programación
-## # Controladores
-Mantenimiento de la coherencia del flujo de datos: Asegúrate de que los controladores sean responsables de manejar las solicitudes de manera eficiente y de interactuar con los modelos de forma coherente.
-Validación de datos de entrada: Valida los datos de entrada de las solicitudes utilizando Laravel's Form Request Validation o métodos similares para mantener la integridad de los datos.
-Seguridad y autorización: Implementa la autenticación y la autorización en los métodos de controlador según sea necesario para proteger las rutas y funcionalidades sensibles.
-Utilización de métodos de acceso de modelos: Utiliza métodos de acceso de modelos para interactuar con los datos del modelo en lugar de acceder directamente a las propiedades.
-Manejo adecuado de errores y excepciones: Implementa manejo de errores y excepciones apropiado para mantener la estabilidad del sistema y proporcionar una experiencia de usuario coherente.
-## # Modelos
-Definición clara de atributos y relaciones: Define claramente los atributos y relaciones del modelo utilizando las convenciones de Eloquent ORM de Laravel.
-Validación de datos: Implementa la validación de datos en los modelos utilizando métodos como validate() para garantizar la integridad de los datos almacenados en la base de datos.
-Métodos de acceso y mutadores: Utiliza métodos de acceso y mutadores para acceder y modificar los atributos del modelo, manteniendo así la encapsulación de datos.
-Métodos de consulta con eloquent: Utiliza métodos de consulta de Eloquent para realizar consultas complejas a la base de datos de manera eficiente y legible.
-Relaciones definidas correctamente: Asegúrate de definir correctamente las relaciones entre modelos utilizando métodos como hasMany, belongsTo, etc., según corresponda.
-## # Vistas
-Separación de la lógica de presentación: Mantén la lógica de presentación separada de la lógica de negocio utilizando plantillas Blade y evita la lógica PHP en las vistas tanto como sea posible.
-Uso de componentes reutilizables: Utiliza componentes Blade reutilizables para evitar la duplicación de código y mejorar el mantenimiento.
-Seguridad de datos en vistas: Escapa todos los datos dinámicos correctamente para prevenir ataques XSS utilizando las directivas de Blade {{ }} o {!! !!} según corresponda.
-Responsividad y accesibilidad: Diseña vistas que sean responsivas y accesibles para garantizar una experiencia de usuario óptima en diferentes dispositivos y para usuarios con diferentes necesidades.
-## # Rutas
-Nomenclatura de rutas descriptiva: Utiliza nombres de ruta descriptivos y significativos que reflejen la acción que realiza la ruta para facilitar la comprensión y el mantenimiento del código.
-Agrupación de rutas por funcionalidad: Agrupa las rutas relacionadas por funcionalidad utilizando el método Route::group() para mantener un enrutamiento organizado y fácil de mantener.
-Protección de rutas sensibles: Protege las rutas sensibles utilizando middleware de autenticación y autorización para restringir el acceso no autorizado a funcionalidades críticas.
-Evitar redundancias: Evita la redundancia en las rutas definiendo patrones de ruta que sigan el principio DRY (Don't Repeat Yourself) y utilizando rutas con parámetros cuando sea necesario.
+### Controladores
+* Evite utilizar directamente funciones de salida como echo o print.
+* Separe las operaciones CRUD en métodos individuales dentro del controlador (por ejemplo, save, update, delete, etc.).
+* Evite la generación de vistas directamente en los métodos del controlador. En su lugar, devuelve datos y deja que las vistas se encarguen de la presentación
+
+### Modelos
+* Agregue comentarios descriptivos sobre los atributos en la definición de tu modelo para proporcionar una guía clara sobre su propósito y significado
+* Los nombres de los modelos deben seguir el estándar de nomenclatura de Laravel, utilizando CamelCase y singular para el nombre del modelo (ejemplo: User, Post, Product).
+* Define explícitamente las propiedades $fillable o $guarded en tus modelos, esto para controlar qué campos se pueden asignar en masa o proteger contra la asignación en masa, respectivamente.
+* Define claramente las relaciones con otros modelos utilizando los métodos proporcionados por Eloquent, como belongsTo(), hasMany(), belongsToMany(), etc.
+* En lugar de acceder directamente a los atributos del modelo, define métodos de acceso y establecimiento (getters y setters) para interactuar con ellos.
+
+### Vistas
+* Todas las vistas deben extender el layout principal de la aplicación (app.blade.php)
+* Todas las vistas deben ser Blade.
+* En lugar de abrir y cerrar bloques PHP (<?php ... ?>), utiliza directivas Blade (@if, @foreach, @switch, etc.) para estructurar la lógica en las vistas.
+* Las vistas deben ser responsables unicamente de la presentación de datos, no de la lógica de negocio. En su lugar, Traslade la lógica compleja a los controladores.
+
+### Rutas
+* Todas las rutas deben estar definidas dentro del archivo de rutas (web.php, api.php)
+* Cada ruta debe estar asociada a un controlador o una acción de cierre (Closure).
+* Mantén las rutas organizadas y utiliza grupos de rutas cuando sea apropiado para aplicar middleware o prefijos de URI.
+* Nombre todas las rutas de manera significativa y coherente con su funcionalidad.
+* Evitar rutas de acción única: Evita definir rutas para acciones únicas; en su lugar, utiliza controladores y métodos explícitos.
+  Incorrecto: Route::get('/contacto', function () { return view('contacto'); });
+  Correcto: Route::get('/contacto', 'ContactoController@index');
+
+
