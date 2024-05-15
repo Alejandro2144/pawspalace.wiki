@@ -1,4 +1,4 @@
-# Guía de Estilo de Programación
+
 Esta guía de estilo de programación establece las normas y prácticas para el correcto desarrollo de nuestro proyecto usando Laravel 10.x y GitHub. Su objetivo es mantener un código limpio, legible y coherente en todo el proyecto.
 
 ### Control de Calidad del Código:
