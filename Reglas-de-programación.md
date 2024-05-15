@@ -22,6 +22,7 @@
 * Mantén las rutas organizadas y utiliza grupos de rutas cuando sea apropiado para aplicar middleware o prefijos de URI.
 * Nombre todas las rutas de manera significativa y coherente con su funcionalidad.
 * Evitar rutas de acción única: Evita definir rutas para acciones únicas; en su lugar, utiliza controladores y métodos explícitos.
-  ** Incorrecto: Route::get('/contacto', function () { return view('contacto'); }); - Correcto: Route::get('/contacto', 'ContactoController@index');
+  ** Incorrecto: Route::get('/contacto', function () { return view('contacto'); });
+  ** Correcto: Route::get('/contacto', 'ContactoController@index');
 
 
