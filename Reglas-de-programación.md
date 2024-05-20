@@ -1,6 +1,4 @@
-# Guía de Buenas Prácticas para Desarrollo en GitHub y Laravel
-
-## GitHub
+# Reglas para el repositorio de GitHub
 
 - No modifique directamente la rama principal.
 - Recuerde siempre ejecutar `git pull` antes de comenzar a trabajar.
@@ -14,13 +12,13 @@
 - Todo pull request debe tener como revisor al arquitecto.
 - Todas las tareas se asignarán en el proyecto vinculado a este repositorio como issues.
 
-## Controladores
+# Reglas para los controladores
 
 * Evite utilizar directamente funciones de salida como `echo` o `print`.
 * Separe las operaciones CRUD en métodos individuales dentro del controlador (por ejemplo, `save`, `update`, `delete`, etc.).
 * Evite la generación de vistas directamente en los métodos del controlador. En su lugar, devuelve datos y deja que las vistas se encarguen de la presentación.
 
-## Modelos
+# Reglas para los modelos
 
 * Agregue comentarios descriptivos sobre los atributos en la definición de tu modelo para proporcionar una guía clara sobre su propósito y significado. Por ejemplo:
 
@@ -39,7 +37,7 @@
 * Define claramente las relaciones con otros modelos utilizando los métodos proporcionados por Eloquent, como `belongsTo()`, `hasMany()`, `belongsToMany()`, etc.
 * En lugar de acceder directamente a los atributos del modelo, define métodos de acceso y establecimiento (getters y setters) para interactuar con ellos.
 
-## Vistas
+## Reglas para las vistas
 
 * Todas las vistas deben extender el layout principal de la aplicación (`app.blade.php`).
 * Todas las vistas deben ser Blade.
@@ -47,7 +45,7 @@
 * Las vistas deben ser responsables únicamente de la presentación de datos, no de la lógica de negocio. Traslade la lógica compleja a los controladores.
 * Todo el texto debe estar en varios idiomas. Habrá 5 idiomas disponibles: en (inglés), es (español), fr (francés), ja (japonés), pt (portugués).
 
-## Rutas
+## Reglas para las rutas
 
 * Todas las rutas deben estar definidas dentro del archivo de rutas (`web.php`, `api.php`).
 * Cada ruta debe estar asociada a un controlador o una acción de cierre (Closure).
