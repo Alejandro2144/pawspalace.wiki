@@ -45,6 +45,7 @@
 * Todas las vistas deben ser Blade.
 * En lugar de abrir y cerrar bloques PHP (`<?php ... ?>`), utiliza directivas Blade (`@if`, `@foreach`, `@switch`, etc.) para estructurar la lógica en las vistas.
 * Las vistas deben ser responsables únicamente de la presentación de datos, no de la lógica de negocio. Traslade la lógica compleja a los controladores.
+* Todo el texto debe estar en varios idiomas. Habrá 5 idiomas disponibles: en (inglés), es (español), fr (francés), ja (japonés), pt (portugués).
 
 ## Rutas
 
