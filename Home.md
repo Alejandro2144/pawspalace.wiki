@@ -6,6 +6,3 @@ En Paws Palace, nos preocupamos por la salud y el bienestar de tus mascotas, por
 
 Equipo PawsPalace
 
-Katherine Benjumea Ortiz
-Angel Martinez
-Alejandro Torres Muñoz
