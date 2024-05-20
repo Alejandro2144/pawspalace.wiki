@@ -33,7 +33,7 @@
      * $this->attributes['created_at'] - string - contains the date of order creation
      * $this->attributes['updated_at'] - string - contains when the order was updated
      */
-
+```
 * Los nombres de los modelos deben seguir el estándar de nomenclatura de Laravel, utilizando CamelCase y singular para el nombre del modelo (ejemplo: `User`, `Post`, `Product`).
 * Define explícitamente las propiedades `$fillable` o `$guarded` en tus modelos, esto para controlar qué campos se pueden asignar en masa o proteger contra la asignación en masa, respectivamente.
 * Define claramente las relaciones con otros modelos utilizando los métodos proporcionados por Eloquent, como `belongsTo()`, `hasMany()`, `belongsToMany()`, etc.
