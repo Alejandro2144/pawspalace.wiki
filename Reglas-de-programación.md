@@ -37,7 +37,7 @@
 * Define claramente las relaciones con otros modelos utilizando los métodos proporcionados por Eloquent, como `belongsTo()`, `hasMany()`, `belongsToMany()`, etc.
 * En lugar de acceder directamente a los atributos del modelo, define métodos de acceso y establecimiento (getters y setters) para interactuar con ellos.
 
-## Reglas para las vistas
+# Reglas para las vistas
 
 * Todas las vistas deben extender el layout principal de la aplicación (`app.blade.php`).
 * Todas las vistas deben ser Blade.
@@ -45,7 +45,7 @@
 * Las vistas deben ser responsables únicamente de la presentación de datos, no de la lógica de negocio. Traslade la lógica compleja a los controladores.
 * Todo el texto debe estar en varios idiomas. Habrá 5 idiomas disponibles: en (inglés), es (español), fr (francés), ja (japonés), pt (portugués).
 
-## Reglas para las rutas
+# Reglas para las rutas
 
 * Todas las rutas deben estar definidas dentro del archivo de rutas (`web.php`, `api.php`).
 * Cada ruta debe estar asociada a un controlador o una acción de cierre (Closure).
