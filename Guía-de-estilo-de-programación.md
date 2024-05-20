@@ -4,5 +4,6 @@ Después de haber realizado cambios en el código y antes de hacer un commit al 
 
   ```sh
   ./vendor/bin/pint
+```
 
 Con esto, Laravel Pint analizará automáticamente los archivos del proyecto en busca de posibles violaciones de las reglas de estilo y, en caso de encontrar alguna, realizará el cambio correspondiente.
