@@ -1,8 +1,5 @@
 # 1.	Logo equipo
 
-# PAWS PALACE
-## Donde la Magia Sucede para las Mascotas
- 
 ![Logo](https://github.com/Alejandro2144/pawspalace/assets/74745343/b2ce04dd-57ef-4486-864b-b8249a7a881b)
 
 # 2.	Modelo verbal definitivo
