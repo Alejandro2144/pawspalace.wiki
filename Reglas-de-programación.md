@@ -6,7 +6,6 @@
   - `feature/{feature-name}`
 - La descripción debe estar en formato kebab, por ejemplo: `feature/create-appointment`
 - Los commits deben seguir estas pautas:
-  - Todo debe estar en minúscula.
   - No debe tener una descripción muy larga.
 - Los Pull Requests (PRs) deben tener una descripción clara de lo que se hizo en la rama.
 - Todo pull request debe tener como revisor al arquitecto.
