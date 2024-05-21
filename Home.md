@@ -4,5 +4,5 @@ Somos tu tienda en línea especializada en el cuidado de mascotas. Ofrecemos una
 
 En Paws Palace, nos preocupamos por la salud y el bienestar de tus mascotas, por lo que estamos aquí para brindarte todo lo que necesitas para cuidarlas adecuadamente. ¡Únete a nuestra comunidad y descubre cómo podemos ayudarte a mantener a tus compañeros peludos felices y saludables!
 
-Equipo PawsPalace
+Equipo PawsPalace.
 
