@@ -11,5 +11,5 @@ PawsPalace es una página web dedicada a la venta de productos para mascotas, co
 ![Diagrama de clases Tienda Software ](https://github.com/Alejandro2144/pawspalace/assets/74745343/9a3e8218-158c-4f34-bfba-fa0096c84c6a)
 
 # Diagrama de arquitectura
-![Diagrama de Arquitectura MVC](https://github.com/Alejandro2144/pawspalace/assets/74745343/446385bb-430a-4467-81b6-02ed6fb6e8a4))
+![Diagrama de Arquitectura MVC](https://github.com/Alejandro2144/pawspalace/assets/74745343/446385bb-430a-4467-81b6-02ed6fb6e8a4)
 
